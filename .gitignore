@@ -1,0 +1,32 @@
+# Redis 运行文件 (不上传)
+Redis/
+
+# SQL 数据库文件 (不上传)
+sql/
+
+# 上传文件目录
+db/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# 编译
+backend/target/
+*.class
+*.jar
+*.war
+
+# 日志
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
