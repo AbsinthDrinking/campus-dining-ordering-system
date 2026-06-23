@@ -67,9 +67,7 @@
 | **Hutool** | 5.8.20 | Java工具类库 |
 | **Fastjson** | 1.2.59 | JSON解析 |
 | **Lombok** | — | 简化POJO代码 |
-| **Guava** | 23.0 | Google工具库 |
 | **ExcelKit** | 2.0.7 | Excel导入导出 |
-| **ip2region** | 1.7.2 | IP归属地解析 |
 | **P6Spy** | 3.8.1 | SQL日志打印 |
 | **Aviator** | 5.2.4 | 表达式计算引擎 |
 | **Maven** | — | 项目构建管理 |
